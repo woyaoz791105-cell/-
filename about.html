@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 | About Me</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 多页面练习：每一页都有相同的导航 -->
+    <header class="site-header">
+        <a class="logo" href="index.html">MY / WEB</a>
+        <nav class="main-nav">
+            <a href="index.html">首页</a>
+            <a class="current" href="about.html">关于我</a>
+            <a href="links.html">我的链接</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <p class="eyebrow">ABOUT ME</p>
+            <h1>一些关于我的碎片</h1>
+            <p>你好，我是<span class="highlight">三土</span>。</p>
+        </section>
+
+        <!-- 练习一：Flexbox 让介绍内容左右排列 -->
+        <section class="about-layout">
+            <figure class="profile-photo">
+                <img src="images/first-fish.png" alt="游戏角色在湖边举着钓到的第一条鱼">
+                <figcaption>这是我在游戏里钓的第一条鱼，就当是我真的钓了罢！</figcaption>
+            </figure>
+
+            <div class="about-content">
+                <h2>我是谁？</h2>
+                <p>
+                    来自设计学院产品设计专业。名字里有一个垚，所以叫自己三土（？）
+                    爱打游戏、爱追番、爱拉片，也喜欢探寻互联网兔子洞~
+                </p>
+
+                <h3>我的关键词</h3>
+                <div class="tag-list">
+                    <span>Product Design</span>
+                    <span>Internet Art</span>
+                    <span>Photography</span>
+                    <span>Game</span>
+                    <span>Music</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="back-home">
+            <a class="button" href="index.html">← 返回首页</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Made with simple HTML + CSS.</p>
+        <a href="links.html">下一页：我的链接 →</a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页 | Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 网站页头：四个页面通过 a 标签互相链接 -->
+    <header class="site-header">
+        <a class="logo" href="index.html">MY / WEB</a>
+        <nav class="main-nav">
+            <a class="current" href="index.html">首页</a>
+            <a href="about.html">关于我</a>
+            <a href="links.html">我的链接</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 练习一：使用 Grid 把文字和色块分成两栏 -->
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">PERSONAL HOMEPAGE · 2026</p>
+                <h1>Hi~ o(*￣▽￣*)ブ<br>这里是三土</h1>
+                <a class="button" href="about.html">从“关于我”开始 →</a>
+            </div>
+
+            <div class="hero-shape" aria-label="蓝紫色装饰图形"></div>
+        </section>
+
+        <!-- 练习一：使用 Grid 排列四张入口卡片 -->
+        <section class="section-block">
+            <div class="section-title">
+                <p class="eyebrow">01 / GRID PRACTICE</p>
+                <h2>两个关于我的入口</h2>
+            </div>
+
+            <div class="home-card-grid">
+                <a class="home-card card-blue" href="about.html">
+                    <span>01</span>
+                    <h3>About Me</h3>
+                    <p>认识我的学习方向、日常兴趣和一些小小的想法。</p>
+                </a>
+
+                <a class="home-card card-pink" href="links.html">
+                    <span>02</span>
+                    <h3>Links</h3>
+                    <p>沿着超链接，看看我在互联网里留下的痕迹。</p>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Made with simple HTML + CSS.</p>
+        <a href="links.html">继续在链接里漫游 →</a>
+    </footer>
+</body>
+</html>
